@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Company Profile Jurusan Teknik Komputer dan Jaringan SMK Banjar Asri">
+<title>TKJ | SMK Banjar Asri</title>
+<style>
+:root{--navy:#07162f;--blue:#087cf0;--cyan:#31d5ee;--ink:#13233d;--muted:#62718a;--light:#f3f7fc;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(7,22,47,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid #ffffff1c}
+.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.3px}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;font-size:14px;font-weight:900;color:#06162e;box-shadow:0 8px 24px #087cf055}
+.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#a9c7e9;font-weight:700}
+nav{display:flex;gap:22px;align-items:center;font-size:13px;color:#dce9f8}
+nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:1px solid #ffffff55;color:#fff;border-radius:9px;padding:7px 11px;font-size:20px}
+.hero{background:radial-gradient(circle at 80% 20%,#0b75c966,transparent 28%),radial-gradient(circle at 15% 90%,#11b9ce33,transparent 30%),linear-gradient(120deg,#06132b,#0a2850 65%,#073b68);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to right,black,transparent)}
+.hero-inner{max-width:1160px;margin:auto;padding:100px 22px 110px;display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-2px;margin:17px 0 20px}
+h1 span{color:var(--cyan)}
+.hero p{color:#c3d5eb;max-width:570px;font-size:16px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font-weight:800;font-size:13px;transition:.2s}
+.primary{background:linear-gradient(100deg,var(--blue),#16b8d4);color:white;box-shadow:0 10px 28px #087cf044}
+.secondary{border:1px solid #ffffff55;color:white}
+.btn:hover{transform:translateY(-2px)}
+.visual{min-height:330px;display:grid;place-items:center;position:relative}
+.glow{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#22c5e655,#087cf022 48%,transparent 70%);display:grid;place-items:center}
+.chip{width:210px;height:210px;border:1px solid #56e5f4aa;border-radius:34px;transform:rotate(-8deg);background:linear-gradient(145deg,#ffffff1c,#ffffff05);box-shadow:0 0 70px #13c9ed33,inset 0 0 35px #12bde522;display:grid;place-items:center;position:relative}
+.chip:before,.chip:after{content:"";position:absolute;inset:-15px;border:1px dashed #49d9e677;border-radius:42px}
+.chip:after{inset:22px;border-style:solid;border-color:#ffffff24}
+.chip strong{font-size:54px;color:#fff;letter-spacing:-4px;transform:rotate(8deg)}
+.chip small{position:absolute;bottom:42px;color:var(--cyan);font-size:10px;letter-spacing:3px;transform:rotate(8deg)}
+.float{position:absolute;background:#102f54dd;border:1px solid #58dff466;color:#dffaff;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:700;box-shadow:0 12px 35px #0003}
+.f1{top:12%;right:0}.f2{bottom:13%;left:0}
+section{padding:82px 22px}
+.container{max-width:1100px;margin:auto}
+.section-head{max-width:680px;margin-bottom:38px}
+.kicker{color:var(--blue);font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-1px;margin:9px 0 13px;color:var(--navy)}
+.section-head p,.muted{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-art{min-height:300px;border-radius:24px;background:linear-gradient(140deg,#071a38,#0c5792);display:grid;place-items:center;position:relative;overflow:hidden;color:white}
+.about-art:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #56dff477;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06}
+.about-art div{position:relative;text-align:center}.about-art b{font-size:66px;display:block;color:var(--cyan)}.about-art span{letter-spacing:4px;font-size:11px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{padding:24px;border:1px solid #e4ebf4;border-radius:17px;background:white;box-shadow:0 10px 30px #122b4a08}
+.card .ico{width:43px;height:43px;border-radius:12px;background:#e7f4ff;color:#087cf0;display:grid;place-items:center;font-size:21px;margin-bottom:15px}
+.card h3{font-size:17px;margin-bottom:8px;color:var(--navy)}
+.card p{font-size:13px;color:var(--muted)}
+.soft{background:var(--light)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:#fff;border:1px solid #e5edf6;border-radius:18px;padding:28px}
+.panel h3{font-size:20px;margin-bottom:13px;color:var(--navy)}
+.panel ul{padding-left:20px;color:var(--muted);font-size:14px}.panel li{padding:5px 0}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.skill{padding:19px 15px;border-radius:14px;background:#fff;border:1px solid #e3ebf5;font-weight:750;font-size:13px;color:#193354}
+.skill span{display:block;color:var(--blue);font-size:20px;margin-bottom:8px}
+.career{background:linear-gradient(120deg,#07162f,#0b3d6a);color:#fff}
+.career h2{color:#fff}.career .section-head p{color:#c4d8ed}
+.career-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.career-item{border:1px solid #ffffff28;background:#ffffff0b;border-radius:13px;padding:18px;font-size:14px;font-weight:700}
+.career-item span{display:block;color:var(--cyan);font-size:22px;margin-bottom:8px}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+.gallery div{min-height:175px;border-radius:16px;padding:18px;display:flex;align-items:end;color:#fff;font-weight:800;background:linear-gradient(145deg,#0a2c51,#087fc0);position:relative;overflow:hidden}
+.gallery div:nth-child(2){background:linear-gradient(145deg,#07314b,#0b9eaa)}
+.gallery div:nth-child(3){background:linear-gradient(145deg,#132344,#5265a9)}
+.gallery div:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff45;border-radius:50%;right:-35px;top:-50px;box-shadow:0 0 0 25px #ffffff0b,0 0 0 50px #ffffff08}
+.gallery span{position:relative}
+.contact-box{background:linear-gradient(120deg,#e9f6ff,#f5fbff);border:1px solid #d7eafa;border-radius:22px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.contact-box p{color:var(--muted);font-size:14px}
+footer{background:#061329;color:#b8c9dd;padding:30px 22px;text-align:center;font-size:12px}
+footer b{color:white}
+.note{font-size:11px;color:#71819a;margin-top:15px}
+@media(max-width:800px){nav{display:none;position:absolute;top:70px;left:12px;right:12px;background:#0a2344;padding:18px;border-radius:13px;flex-direction:column;align-items:flex-start}.menu{display:block}nav.open{display:flex}.hero-inner{grid-template-columns:1fr;padding-top:70px;gap:15px}.visual{min-height:260px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.career-grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery div:first-child{grid-column:span 2}.contact-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){section{padding:62px 18px}.hero-inner{padding:65px 18px 70px}.cards,.split,.career-grid,.gallery{grid-template-columns:1fr}.gallery div:first-child{grid-column:auto}.float{font-size:10px}.f1{right:-5px}.f2{left:-5px}.contact-box{padding:24px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="brand" href="#home"><div class="logo">TKJ</div><div>SMK BANJAR ASRI<small>TEKNIK KOMPUTER & JARINGAN</small></div></a>
+<button class="menu" aria-label="Buka menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#profil">Profil</a><a href="#visi">Visi & Misi</a><a href="#kompetensi">Kompetensi</a><a href="#fasilitas">Fasilitas</a><a href="#karier">Karier</a><a href="#kontak">Kontak</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">Future starts with technology</div><h1>Jelajahi Dunia<br><span>Teknologi.</span></h1><p>Selamat datang di Jurusan Teknik Komputer dan Jaringan SMK Banjar Asri. Tempat belajar, berkreasi, dan mengembangkan keterampilan teknologi untuk masa depan digital.</p><div class="actions"><a class="btn primary" href="#profil">Kenali Jurusan Kami ↗</a><a class="btn secondary" href="#kompetensi">Lihat Kompetensi</a></div></div>
+<div class="visual"><div class="glow"><div class="chip"><strong>TKJ</strong><small>CONNECT • CREATE • INNOVATE</small></div></div><div class="float f1">⌘ Computer Network</div><div class="float f2">◉ Digital Skills</div></div>
+</div></section>
+<section id="profil"><div class="container about-grid">
+<div class="about-art"><div><b>TKJ</b><span>SMK BANJAR ASRI</span></div></div>
+<div><div class="kicker">Tentang jurusan</div><h2>Mengenal Teknik Komputer dan Jaringan</h2><p class="muted">Teknik Komputer dan Jaringan (TKJ) adalah bidang keahlian yang mempelajari komputer, perangkat jaringan, sistem operasi, server, serta teknologi komunikasi data. Pembelajaran menggabungkan teori dan praktik agar siswa memiliki keterampilan yang dapat diterapkan di dunia kerja maupun usaha mandiri.</p><p class="muted" style="margin-top:13px">Kami mendorong siswa menjadi pribadi yang kompeten, kreatif, disiplin, bertanggung jawab, dan siap mengikuti perkembangan teknologi.</p></div>
+</div></section>
+<section class="soft" id="visi"><div class="container"><div class="section-head"><div class="kicker">Arah dan tujuan</div><h2>Visi & Misi Jurusan</h2><p>Landasan untuk membentuk peserta didik yang siap menghadapi tantangan teknologi masa kini dan masa depan.</p></div>
+<div class="split"><div class="panel"><h3>✦ Visi</h3><p class="muted">Menjadi jurusan yang unggul dalam menghasilkan lulusan yang kompeten, profesional, berkarakter, serta mampu bersaing di bidang teknologi informasi dan jaringan komputer.</p></div>
+<div class="panel"><h3>◎ Misi</h3><ul><li>Menyelenggarakan pembelajaran komputer dan jaringan yang berkualitas.</li><li>Mengembangkan keterampilan praktik sesuai kebutuhan dunia industri.</li><li>Membentuk peserta didik yang disiplin, kreatif, dan bertanggung jawab.</li><li>Mendorong kemampuan beradaptasi dengan perkembangan teknologi.</li><li>Mempersiapkan lulusan untuk bekerja, berwirausaha, atau melanjutkan pendidikan.</li></ul></div></div></div></section>
+<section id="kompetensi"><div class="container"><div class="section-head"><div class="kicker">Belajar dan praktik</div><h2>Kompetensi Keahlian</h2><p>Bekal keterampilan dasar hingga penerapan teknologi komputer dan jaringan.</p></div>
+<div class="skills"><div class="skill"><span>▣</span>Perakitan Komputer</div><div class="skill"><span>⌘</span>Instalasi Sistem Operasi</div><div class="skill"><span>⌁</span>Jaringan LAN & WLAN</div><div class="skill"><span>◈</span>Konfigurasi Router & Switch</div><div class="skill"><span>▤</span>Administrasi Server</div><div class="skill"><span>⌕</span>Troubleshooting</div><div class="skill"><span>◉</span>Keamanan Jaringan Dasar</div><div class="skill"><span>↗</span>Teknologi Internet</div></div></div></section>
+<section class="soft" id="fasilitas"><div class="container"><div class="section-head"><div class="kicker">Lingkungan belajar</div><h2>Fasilitas & Kegiatan</h2><p>Fasilitas pembelajaran mendukung siswa untuk mengenal perangkat dan melakukan praktik secara langsung.</p></div>
+<div class="cards"><div class="card"><div class="ico">▦</div><h3>Laboratorium Komputer</h3><p>Ruang praktik untuk pembelajaran komputer dan teknologi informasi.</p></div><div class="card"><div class="ico">⌁</div><h3>Perangkat Jaringan</h3><p>Pengenalan dan praktik penggunaan perangkat jaringan komputer.</p></div><div class="card"><div class="ico">⚙</div><h3>Pembelajaran Praktik</h3><p>Kegiatan praktik untuk melatih kemampuan analisis dan pemecahan masalah.</p></div></div>
+<div class="gallery" style="margin-top:22px"><div><span>Praktik Komputer</span></div><div><span>Belajar Jaringan</span></div><div><span>Kolaborasi Siswa</span></div></div><p class="note">Area galeri ini merupakan ilustrasi desain. Ganti dengan foto asli kegiatan dan fasilitas jurusan.</p>
+</div></section>
+<section class="career" id="karier"><div class="container"><div class="section-head"><div class="kicker">Masa depan lulusan</div><h2>Peluang Karier Lulusan TKJ</h2><p>Keterampilan TKJ dapat menjadi bekal untuk meniti berbagai bidang pekerjaan teknologi.</p></div>
+<div class="career-grid"><div class="career-item"><span>⌘</span>Teknisi Komputer</div><div class="career-item"><span>⌁</span>Teknisi Jaringan</div><div class="career-item"><span>▤</span>IT Support</div><div class="career-item"><span>◈</span>Network Administrator</div><div class="career-item"><span>◉</span>Teknisi Instalasi Internet</div><div class="career-item"><span>↗</span>Wirausaha Jasa Komputer</div></div></div></section>
+<section id="kontak"><div class="container"><div class="contact-box"><div><div class="kicker">Mari bergabung</div><h2>Bangun Masa Depan Digital Bersama Kami</h2><p>Kenali lebih dekat Jurusan TKJ SMK Banjar Asri.</p><p class="note">Alamat, nomor telepon, email, dan akun media sosial sekolah dapat ditambahkan di bagian ini.</p></div><a class="btn primary" href="mailto:info@sekolah.sch.id">Hubungi Sekolah ↗</a></div></div></section>
+</main>
+<footer><b>TKJ SMK BANJAR ASRI</b><br>Belajar Teknologi, Membangun Masa Depan.<br><span>© <span id="year"></span> Jurusan Teknik Komputer dan Jaringan</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));</script>
+</body></html>
